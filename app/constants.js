@@ -1,0 +1,17 @@
+export const MY_PROJECTS = [
+    { name: 'HawkEye', img: 'hawkeye/login.png', link: '/project/hawkeye', keywords: ['Java', 'Spring', 'Vue', 'React', 'React Native', 'MySQL', 'Uni-app', 'SQLite'], desc: 'Industrial IoT Solution for Predictive Maintenance and Operational Intelligence.' },
+    { name: 'HEALS', img: 'heals/img1.png', link: '/project/heals', keywords: ['React', 'React Native', 'Vue', 'Java', 'MySQL', 'Spring'], desc: 'A medical-field platform dedicated to content sharing and dissemination.' },
+    { name: 'Mini Program', img: 'miniprogram/3.jpg', link: '/project/miniprogram', keywords: ['JavaScript', 'WXML', 'WXSS'], desc: 'Cross-platform and cross-system mini-program based on WeChat' },
+    // { name: 'RAYS', img: 'myqa/index.png', link: '/project/my_qa', keywords: ['Java', 'Spring', 'Vue', 'ElementUI', 'PostgreSQL'], desc: 'Projects completed independently by myself, Front-end and back-end separation mode, it is a platform to assist me in learning programming.' },
+    { name: 'EverLearning', img: 'everlearning/1.png', link: '/project/everlearning', keywords: ['Python', 'FastAPI', 'React', 'AWS', 'PostgreSQL', 'Flutter'], desc: 'Python + AWS, online learning and sharing cloud application.' },
+    { name: 'Home Fixer', img: 'homefixer/banner.png', link: '/project/homefixer', keywords: ['Java', 'Spring', 'React', 'React Native', 'MySQL', 'Redis', 'Kafka'], desc: 'Microservice architecture home service platform.' },
+    { name: 'Outdoor Club', img: 'sewa/index1.png', link: '/project/outdoorClub', keywords: ['PHP', 'MySQL', 'HTML', 'CSS', 'Bootstrap', 'git'], desc: 'A collaborative PHP + HTML project focused on the field of outdoor sports.' },
+    { name: 'Merge Cats', img: 'mergecats/cover.png', link: '/project/mergecats', keywords: ['Unity', 'C++'], desc: 'A casual game pargramme written in C++ and Unity.' },
+    { name: 'Kanban', img: 'kanban/1.png', link: '/project/kanban', keywords: ['Python', 'Firebase', 'GCP', 'NoSQL', 'HTML'], desc: 'A dynamic, multi-user Kanban board application using Python, Firebase, and Google Cloud Platform.' },
+    { name: 'F1 Dashboard', img: 'f1dashboard/1.png', link: '/project/f1dashboard', keywords: ['Python', 'Firebase', 'GCP', 'NoSQL', 'HTML'], desc: 'A comprehensive Formula 1 data analytics dashboard from the ground up, featuring interactive data visualization and comparison tools.' },
+    { name: 'Bubble Level', img: 'bubble-level/1.png', link: '/project/bubblelevel', keywords: ['Kotlin', 'Canvas', 'Android Development', 'Git'], desc: 'This project is a native Android application that functions as a digital bubble level, enabling users to measure the flatness, levelness, or verticality of surfaces using their mobile devices.' },
+    { name: 'IR System', img: 'ir/5.png', link: '/project/irsystem', keywords: ['Information Retrieval', 'Java', 'Algorithms'], desc: 'An Information Retrieval system implemented using Java and algorithms.' },
+    { name: 'Arimaa', img: 'arimaa/1.png', link: '/project/arimaa', keywords: ['Kotlin', 'Canvas', 'Android Development', 'Git'], desc: 'A classic strategy board game Arimaa developed using Kotlin' },
+    { name: 'Todo List', img: 'todo-list/6.png', link: '/project/todolist', keywords: ['Kotlin', 'SQLite', 'Android Development', 'Git'], desc: 'An Android To-Do List application developed entirely in Kotlin, with complete data persistence implemented through SQLite.' },
+
+]

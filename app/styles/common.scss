@@ -1,0 +1,89 @@
+// flex
+@for $i from 1 through 10 {
+    .flex-#{$i} {
+        flex: $i;
+    }
+}
+
+// padding
+$step: 0.25rem;
+
+@for $i from 0 through 8 {
+    .p-#{$i} {
+        padding: $i * $step;
+    }
+
+    .pl-#{$i} {
+        padding-left: $i * $step;
+    }
+
+    .pr-#{$i} {
+        padding-right: $i * $step !important;
+    }
+
+    .pt-#{$i} {
+        padding-top: $i * $step !important;
+    }
+
+    .pb-#{$i} {
+        padding-bottom: $i * $step !important;
+    }
+}
+
+// margin
+@for $i from 0 through 8 {
+    .m-#{$i} {
+        margin: $i * $step;
+    }
+
+    .ml-#{$i} {
+        margin-left: $i * $step;
+    }
+
+    .mr-#{$i} {
+        margin-right: $i * $step;
+    }
+
+    .mt-#{$i} {
+        margin-top: $i * $step;
+    }
+
+    .mb-#{$i} {
+        margin-bottom: $i * $step;
+    }
+}
+// font size
+$font_size: 0.8rem;
+
+@for $i from 0 through 8 {
+    .fs-#{$i} {
+        font-size: $i * 0.25 + $font_size !important;
+    }
+}
+// font-weight
+.fw-normal {
+    font-weight: normal;
+}
+$fw_base: 100;
+@for $i from 1 through 7 {
+    .fw-#{$i} {
+        font-weight: $i * $fw_base;
+    }
+}
+
+.page-container {
+    padding: 0 1rem;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+@media screen and (min-width: 1200px) {
+    .page-container {
+        padding-left: 15vw !important;
+        padding-right: 15vw !important;
+    }
+}

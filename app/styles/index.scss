@@ -1,0 +1,93 @@
+.index {
+    position: relative;
+    width: 100%;
+    min-height: 600px;
+
+    .bg {
+        position: fixed;
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        z-index: -1;
+    }
+
+    .orb-wrapper {
+        position: relative;
+        height: 600px;
+    }
+
+    .my-info {
+        position: absolute;
+        left: 0;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        .my-name {
+            .text-content {
+                font-weight: 800;
+            }
+        }
+    }
+
+    .intro-item {
+        list-style: initial !important;
+    }
+
+    .elec-card {
+        border-radius: 16px;
+        padding: 6px;
+    }
+
+    .project-detail {
+        height: 60vh;
+        overflow: hidden;
+        border-radius: 16px;
+        background-color: #2c2c2c;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+
+        .detail-content {
+            position: relative;
+            padding: 20px;
+            width: 40%;
+            height: 60vh;
+            background-color: #2b99ff;
+
+            .content-item {
+                position: relative;
+                z-index: 10;
+            }
+
+            &:after {
+                content: "";
+                position: absolute;
+                right: -30px;
+                top: 0;
+                bottom: 0;
+                width: 70px;
+                background-color: #2b99ff;
+                transform: skew(-6deg, 0deg);
+                z-index: 2;
+                box-shadow: 10px 0px 10px 0px #5352528a;
+            }
+
+            .view-detail {
+                display: inline-block;
+                padding: 0 20px;
+                height: 40px;
+                line-height: 40px;
+                border-radius: 20px;
+                color: #1890ff;
+                background-color: #fff;
+                box-shadow: 0 0 0px 2px #fff;
+                transition: all ease-in-out .3s;
+
+                &:hover {
+                    box-shadow: none;
+                }
+            }
+        }
+    }
+}
